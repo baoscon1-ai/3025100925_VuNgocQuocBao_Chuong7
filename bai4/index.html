@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 4 - Danh mục sản phẩm responsive</title>
+
+  <!-- Nhúng Bootstrap 3 CSS cục bộ -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- CSS phụ giúp ảnh không bị méo và thẻ sản phẩm đều nhau -->
+  <style>
+    .product-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .product-price {
+      color: #d9534f;
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    .thumbnail .caption h4 {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container" style="margin-top: 30px; margin-bottom: 40px;">
+    <h2 class="page-header text-center">Danh mục Phụ kiện Công nghệ</h2>
+
+    <!-- Hệ lưới responsive: xs 1 cột, sm 2 cột, md 3 cột, lg 4 cột -->
+    <div class="row">
+
+      <!-- Sản phẩm 1 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/banphim/400/300" alt="Bàn phím cơ không dây" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Bàn phím cơ không dây</h4>
+            <p class="product-price">1.250.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Bàn phím cơ không dây"
+              data-price="1.250.000đ"
+              data-img="https://picsum.photos/seed/banphim/400/300"
+              data-desc="Bàn phím cơ layout 75%, kết nối 3 chế độ Bluetooth/2.4G/Type-C, switch gõ êm, pin dùng liên tục 2 tuần.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 2 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/chuot/400/300" alt="Chuột công thái học" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Chuột công thái học</h4>
+            <p class="product-price">690.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Chuột công thái học"
+              data-price="690.000đ"
+              data-img="https://picsum.photos/seed/chuot/400/300"
+              data-desc="Thiết kế ôm sát lòng bàn tay giảm mỏi cổ tay khi code lâu, nút bấm Silent không gây tiếng ồn, cảm biến 4000 DPI.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 3 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/tainghe/400/300" alt="Tai nghe chụp tai ANC" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Tai nghe chụp tai ANC</h4>
+            <p class="product-price">1.890.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Tai nghe chụp tai ANC"
+              data-price="1.890.000đ"
+              data-img="https://picsum.photos/seed/tainghe/400/300"
+              data-desc="Công nghệ chống ồn chủ động ANC lọc tạp âm hiệu quả, đệm tai êm ái, thời lượng pin lên đến 40 giờ.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 4 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/manhinh/400/300" alt="Màn hình 24 inch IPS" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Màn hình 24 inch IPS</h4>
+            <p class="product-price">3.450.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Màn hình 24 inch IPS"
+              data-price="3.450.000đ"
+              data-img="https://picsum.photos/seed/manhinh/400/300"
+              data-desc="Độ phân giải Full HD, tấm nền IPS góc nhìn rộng 178 độ, tần số quét 100Hz bảo vệ mắt khi học tập và làm việc.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 5 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/balo/400/300" alt="Balo chống sốc 15.6 inch" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Balo chống sốc 15.6 inch</h4>
+            <p class="product-price">520.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Balo chống sốc 15.6 inch"
+              data-price="520.000đ"
+              data-img="https://picsum.photos/seed/balo/400/300"
+              data-desc="Chất liệu vải trượt nước nhẹ, ngăn đệm dày bảo vệ laptop an toàn, thiết kế tối giản phù hợp đi học và đi làm.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 6 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/ssd/400/300" alt="Ổ cứng SSD di động 1TB" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Ổ cứng SSD di động 1TB</h4>
+            <p class="product-price">2.190.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Ổ cứng SSD di động 1TB"
+              data-price="2.190.000đ"
+              data-img="https://picsum.photos/seed/ssd/400/300"
+              data-desc="Tốc độ đọc ghi lên tới 1050MB/s qua cổng USB 3.2 Gen 2, vỏ nhôm tản nhiệt tốt, nhỏ gọn bỏ túi tiện lợi.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 7 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/hub/400/300" alt="Hub chuyển đổi Type-C 7-in-1" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Hub chuyển đổi Type-C 7-in-1</h4>
+            <p class="product-price">480.000đ</p>
+            <button type="button" class="btn btn-primary btn-block btn-detail"
+              data-toggle="modal" data-target="#productModal"
+              data-name="Hub chuyển đổi Type-C 7-in-1"
+              data-price="480.000đ"
+              data-img="https://picsum.photos/seed/hub/400/300"
+              data-desc="Mở rộng cổng HDMI 4K, 3 cổng USB 3.0, khe đọc thẻ SD/TF và cổng sạc nhanh PD 100W cho laptop mỏng nhẹ.">
+              Chi tiết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 8 -->
+      <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="thumbnail">
+          <img src="https://picsum.photos/seed/giado/400/300" alt="Giá đỡ laptop hợp kim nhôm" class="img-responsive product-img">
+          <div class="caption">
+            <h4>Giá đỡ laptop hợp kim nhôm</h4>
+            <p class="product-price">350.000đ</p>
+            <button type="button" class="btn btn

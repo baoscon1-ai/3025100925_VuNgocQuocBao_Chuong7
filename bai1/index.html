@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <!-- Thẻ viewport giúp hiển thị đúng tỉ lệ trên thiết bị di động -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 1 - Giới thiệu bản thân</title>
+
+  <!-- Nhúng Bootstrap 3 CSS từ tệp cục bộ -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Container chính căn giữa nội dung -->
+  <div class="container" style="margin-top: 40px; margin-bottom: 40px;">
+    <div class="row">
+      
+      <!-- Cột ảnh đại diện -->
+      <div class="col-xs-12 col-sm-4 text-center">
+        <img src="img/avatar.webp"
+             alt="Ảnh đại diện Vũ Ngọc Quốc Bảo"
+             class="img-circle img-responsive center-block"
+             style="width: 200px; height: 200px; object-fit: cover; margin-bottom: 20px;">
+      </div>
+
+      <!-- Cột thông tin giới thiệu -->
+      <div class="col-xs-12 col-sm-8">
+        <h1>Vũ Ngọc Quốc Bảo</h1>
+        <p class="lead">
+          Sinh viên ngành Công nghệ Thông tin – Lớp TH30.08 (MSSV: 3025100925).
+          Đam mê lập trình web, thiết kế giao diện responsive và ứng dụng công nghệ vào thực tế.
+        </p>
+
+        <hr>
+
+        <!-- Danh sách sở thích không dấu chấm đầu dòng -->
+        <h3>Sở thích cá nhân</h3>
+        <ul class="list-unstyled">
+          <li><strong>Thể thao:</strong> Đánh cầu lông, bóng chuyền.</li>
+          <li><strong>Công nghệ:</strong> Học lập trình Web, Python, Java và khám phá công cụ AI.</li>
+          <li><strong>Giải trí:</strong> Nghe nhạc, chơi game và nấu ăn.</li>
+          <li><strong>Mục tiêu:</strong> Xây dựng giao diện web chuẩn chỉnh, tối ưu trải nghiệm người dùng.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Nhúng jQuery trước, sau đó mới nhúng Bootstrap 3 JS -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+</html>

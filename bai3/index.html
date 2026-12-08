@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 3 - Form đăng ký học phần</title>
+
+  <!-- Nhúng Bootstrap 3 CSS cục bộ -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Thanh điều hướng kèm ô tìm kiếm form-inline -->
+  <nav class="navbar navbar-default">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navMenu" aria-expanded="false">
+          <span class="sr-only">Mở menu</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#">Cổng Đăng Ký Học Phần</a>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <form class="navbar-form navbar-right form-inline" role="search">
+          <div class="form-group">
+            <label class="sr-only" for="timkiem">Tìm học phần</label>
+            <input type="text" id="timkiem" class="form-control" placeholder="Tìm tên học phần...">
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <span class="glyphicon glyphicon-search" aria-hidden="true"></span> Tìm
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Nội dung chính: Form đăng ký -->
+  <div class="container" style="margin-bottom: 50px;">
+    <div class="row">
+      <div class="col-md-8 col-md-offset-2">
+        <h2 class="page-header">Đăng ký học phần</h2>
+
+        <!-- Form trình bày ngang (form-horizontal) từ mốc >= 768px (sm) -->
+        <form class="form-horizontal" action="#" method="post">
+
+          <!-- Họ tên -->
+          <div class="form-group">
+            <label for="hoten" class="col-sm-3 control-label">Họ và tên *</label>
+            <div class="col-sm-9">
+              <input type="text" class="form-control" id="hoten" name="hoten" placeholder="Nhập họ và tên" required>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email" class="col-sm-3 control-label">Email *</label>
+            <div class="col-sm-9">
+              <input type="email" class="form-control" id="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+          </div>
+
+          <!-- Số điện thoại -->
+          <div class="form-group">
+            <label for="sdt" class="col-sm-3 control-label">Số điện thoại *</label>
+            <div class="col-sm-9">
+              <input type="tel" class="form-control" id="sdt" name="sdt" placeholder="09xxxxxxxx" pattern="[0-9]{10,11}" required>
+            </div>
+          </div>
+
+          <!-- Ngày sinh -->
+          <div class="form-group">
+            <label for="ngaysinh" class="col-sm-3 control-label">Ngày sinh *</label>
+            <div class="col-sm-9">
+              <input type="date" class="form-control" id="ngaysinh" name="ngaysinh" required>
+            </div>
+          </div>
+
+          <!-- Giới tính (Radio) -->
+          <div class="form-group">
+            <label class="col-sm-3 control-label">Giới tính *</label>
+            <div class="col-sm-9">
+              <label class="radio-inline">
+                <input type="radio" name="gioitinh" value="Nam" checked required> Nam
+              </label>
+              <label class="radio-inline">
+                <input type="radio" name="gioitinh" value="Nữ"> Nữ
+              </label>
+              <label class="radio-inline">
+                <input type="radio" name="gioitinh" value="Khác"> Khác
+              </label>
+            </div>
+          </div>
+
+          <!-- Chọn học phần (Select) -->
+          <div class="form-group">
+            <label for="hocphan" class="col-sm-3 control-label">Học phần *</label>
+            <div class="col-sm-9">
+              <select class="form-control" id="hocphan" name="hocphan" required>
+                <option value="">-- Chọn học phần đăng ký --</option>
+                <option value="WEB">Các ngôn ngữ thiết kế Web</option>
+                <option value="JAVA">Lập trình hướng đối tượng Java</option>
+                <option value="PYTHON">Lập trình Python</option>
+                <option value="CSDL">Quản trị Cơ sở dữ liệu</option>
+                <option value="AI">Trí tuệ nhân tạo</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Ghi chú (Textarea) -->
+          <div class="form-group">
+            <label for="ghichu" class="col-sm-3 control-label">Ghi chú</label>
+            <div class="col-sm-9">
+              <textarea class="form-control" id="ghichu" name="ghichu" rows="3" placeholder="Nhập yêu cầu hoặc ghi chú thêm (nếu có)..."></textarea>
+            </div>
+          </div>
+
+          <!-- Đồng ý điều khoản (Checkbox) -->
+          <div class="form-group">
+            <div class="col-sm-offset-3 col-sm-9">
+              <div class="checkbox">
+                <label for="dieukhoan">
+                  <input type="checkbox" id="dieukhoan" name="dieukhoan" required>
+                  Tôi đồng ý với các quy định đăng ký học phần của nhà trường *
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nút gửi và nhập lại -->
+          <div class="form-group">
+            <div class="col-sm-offset-3 col-sm-9">
+              <button type="submit" class="btn btn-primary">
+                <span class="glyphicon glyphicon-ok" aria-hidden="true"></span> Đăng ký
+              </button>
+              <button type="reset" class="btn btn-default">Nhập lại</button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nhúng jQuery trước, Bootstrap JS sau -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+</html>

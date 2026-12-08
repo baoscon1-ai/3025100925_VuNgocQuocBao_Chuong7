@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 2 - Quản lý khóa học</title>
+
+  <!-- Nhúng Bootstrap 3 CSS cục bộ -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <div class="container" style="margin-top: 30px; margin-bottom: 40px;">
+    <h2 class="page-header">Quản lý khóa học</h2>
+
+    <!-- Thông báo Alert có nút đóng -->
+    <div class="alert alert-info alert-dismissible" role="alert">
+      <button type="button" class="close" data-dismiss="alert" aria-label="Đóng">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <strong>Thông báo:</strong> Danh sách khóa học học kỳ mới đã được cập nhật. Chọn tab để xem chi tiết.
+    </div>
+
+    <!-- Thanh chuyển Tab -->
+    <ul class="nav nav-tabs" role="tablist">
+      <li role="presentation">
+        <a href="#thongtin" aria-controls="thongtin" role="tab" data-toggle="tab">Thông tin</a>
+      </li>
+      <li role="presentation" class="active">
+        <a href="#danhsach" aria-controls="danhsach" role="tab" data-toggle="tab">Danh sách</a>
+      </li>
+    </ul>
+
+    <!-- Nội dung các Tab -->
+    <div class="tab-content" style="padding-top: 20px;">
+
+      <!-- Tab 1: Thông tin -->
+      <div role="tabpanel" class="tab-pane fade" id="thongtin">
+        <div class="panel panel-default">
+          <div class="panel-heading"><strong>Giới thiệu chương trình đào tạo</strong></div>
+          <div class="panel-body">
+            <p>Hệ thống quản lý các khóa học lập trình Web và Công nghệ Thông tin dành cho sinh viên.</p>
+            <p>Mỗi khóa học đều có thời lượng thực hành chiếm trên 60%, hỗ trợ kiểm thử responsive trên đa thiết bị.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Danh sách khóa học -->
+      <div role="tabpanel" class="tab-pane fade in active" id="danhsach">
+        <!-- Bảng responsive, có dòng xen kẽ và hiệu ứng di chuột -->
+        <div class="table-responsive">
+          <table class="table table-striped table-hover table-bordered">
+            <thead>
+              <tr class="active">
+                <th>Mã KH</th>
+                <th>Tên khóa học</th>
+                <th>Thời lượng</th>
+                <th>Học phí (VNĐ)</th>
+                <th class="text-center">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>WEB101</td>
+                <td>HTML5 &amp; CSS3 Cơ bản</td>
+                <td>30 giờ</td>
+                <td>1.500.000</td>
+                <td class="text-center">
+                  <div class="btn-group btn-group-sm" role="group" aria-label="Thao tác khóa học">
+                    <button type="button" class="btn btn-success">
+                      <span class="glyphicon glyphicon-plus" aria-hidden="true"></span> Thêm
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                      <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span> Sửa
+                    </button>
+                    <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#modalXoa">
+                      <span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Xóa
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>WEB102</td>
+                <td>Thiết kế Web Responsive với Bootstrap</td>
+                <td>36 giờ</td>
+                <td>2.000.000</td>
+                <td class="text-center">
+                  <div class="btn-group btn-group-sm" role="group" aria-label="Thao tác khóa học">
+                    <button type="button" class="btn btn-success">
+                      <span class="glyphicon glyphicon-plus" aria-hidden="true"></span> Thêm
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                      <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span> Sửa
+                    </button>
+                    <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#modalXoa">
+                      <span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Xóa
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>JS201</td>
+                <td>JavaScript &amp; DOM Nâng cao</td>
+                <td>45 giờ</td>
+                <td>2.500.000</td>
+                <td class="text-center">
+                  <div class="btn-group btn-group-sm" role="group" aria-label="Thao tác khóa học">
+                    <button type="button" class="btn btn-success">
+                      <span class="glyphicon glyphicon-plus" aria-hidden="true"></span> Thêm
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                      <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span> Sửa
+                    </button>
+                    <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#modalXoa">
+                      <span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Xóa
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>PY301</td>
+                <td>Lập trình Python ứng dụng</td>
+                <td>40 giờ</td>
+                <td>2.200.000</td>
+                <td class="text-center">
+                  <div class="btn-group btn-group-sm" role="group" aria-label="Thao tác khóa học">
+                    <button type="button" class="btn btn-success">
+                      <span class="glyphicon glyphicon-plus" aria-hidden="true"></span> Thêm
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                      <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span> Sửa
+                    </button>
+                    <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#modalXoa">
+                      <span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Xóa
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>DB202</td>
+                <td>Quản trị Cơ sở dữ liệu SQL Server</td>
+                <td>45 giờ</td>
+                <td>2.400.000</td>
+                <td class="text-center">
+                  <div class="btn-group btn-group-sm" role="group" aria-label="Thao tác khóa học">
+                    <button type="button" class="btn btn-success">
+                      <span class="glyphicon glyphicon-plus" aria-hidden="true"></span> Thêm
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                      <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span> Sửa
+                    </button>
+                    <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#modalXoa">
+                      <span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Xóa
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Modal xác nhận xóa khóa học -->
+  <div class="modal fade" id="modalXoa" tabindex="-1" role="dialog" aria-labelledby="modalXoaLabel">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Đóng">
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <h4 class="modal-title" id="modalXoaLabel">Xác nhận xóa khóa học</h4>
+        </div>
+        <div class="modal-body">
+          Bạn có chắc chắn muốn xóa khóa học này khỏi danh sách không? Hành động này không thể hoàn tác.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Hủy</button>
+          <button type="button" class="btn btn-danger" data-dismiss="modal">Xác nhận xóa</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nhúng jQuery trước, Bootstrap JS sau -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+</html>
